@@ -129,17 +129,7 @@ Exploring approaches to identify, analyze, and mitigate hallucinations in vision
 <tr>
 <td colspan="2" valign="top">
 
-### 🌐 Web Technologies Coursework
 
-Academic web development exercises and practical implementation projects.
-
-**Repository:** [wbt-summer-2025-2026](https://github.com/Muntasirul-Hoque/wbt-summer-2025-2026)
-
-</td>
-</tr>
-</table>
-
-*Research topics are ongoing explorations. Further details and results will be shared as the work becomes publicly available.*
 
 ## 🏆 Achievements
 

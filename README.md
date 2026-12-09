@@ -1,28 +1,161 @@
-<h1 align="center">Hi 👋, I'm Muntasirul Hoque</h1>
-<h3 align="center">CSE Undergraduate | Aspiring Data Analyst | Machine Learning Enthusiast</h3>
+ <div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=muntasirul-hoque&label=Profile%20views&color=0e75b6&style=flat" alt="muntasirul-hoque" /> </p>
+# Hi, I'm Muntasirul Hoque 👋
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=muntasirul-hoque" alt="muntasirul-hoque" /></a> </p>
+### CSE Student @ AIUB · Aspiring Software Developer · AI/ML Research Enthusiast
 
-- 🔭 I’m currently working on **House Price Prediction Using Machine Learning**
+*Building practical software, exploring intelligent systems, and learning by doing.*
 
-- 👯 I’m looking to collaborate on Data Analytics, Machine Learning & Open-source projects **Adaptive-Graph-Compression-using-Reinforcement-Learning-for-Efficient-GraphRAG**
+[![GitHub](https://img.shields.io/badge/GitHub-Muntasirul--Hoque-181717?style=flat-square&logo=github)](https://github.com/Muntasirul-Hoque)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/)
+[![Profile Views](https://komarev.com/ghpvc/?username=Muntasirul-Hoque&style=flat-square&color=blue)](https://github.com/Muntasirul-Hoque)
 
-- 👨‍💻 All of my projects are available at [https://muntasirulhoque.vercel.app/](https://muntasirulhoque.vercel.app/)
+</div>
 
-- 📫 How to reach me **muntasirulhoque7@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/muntasirul-hoque" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muntasirul-hoque" height="30" width="40" /></a>
-</p>
+## 👨‍💻 About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+I'm a Computer Science and Engineering student at **American International University-Bangladesh (AIUB)** interested in software engineering, artificial intelligence, and data-driven applications.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=muntasirul-hoque&show_icons=true&locale=en&layout=compact" alt="muntasirul-hoque" /></p>
+I enjoy turning concepts into working applications while strengthening my programming and engineering fundamentals. Alongside web development, I'm exploring machine learning, NLP, knowledge graphs, and efficient retrieval systems.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=muntasirul-hoque&show_icons=true&locale=en" alt="muntasirul-hoque" /></p>
+- 🎓 Pursuing CSE at AIUB
+- 💻 Learning through hands-on development and coursework projects
+- 🐍 Strengthening my Python and machine learning skills
+- 🤖 Exploring LLMs, NLP, and vision-language models
+- 🔗 Interested in GraphRAG, knowledge graphs, and retrieval efficiency
+- 🏆 Dean's Award recipient across multiple academic terms
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=muntasirul-hoque&" alt="muntasirul-hoque" /></p>
+## 🧩 What I Do
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Software Development
+
+- Programming fundamentals
+- Web technologies and application development
+- Practical problem-solving
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI & Intelligent Systems
+
+- Machine learning fundamentals
+- NLP and large language models
+- AI-powered applications
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Data Science
+
+- Data analysis and experimentation
+- Data-driven problem-solving
+- Exploring intelligent data applications
+
+</td>
+<td width="50%" valign="top">
+
+### 🔬 Research & Exploration
+
+- GraphRAG and knowledge graphs
+- Vision-language model hallucination
+- Retrieval efficiency and AI evaluation
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Languages & Web Technologies
+
+[![My Skills](https://skillicons.dev/icons?i=python,html,css,js&theme=dark)](https://skillicons.dev)
+
+### Tools & Platforms
+
+[![My Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)](https://skillicons.dev)
+
+### Currently Exploring
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-Exploring-8A2BE2?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-Exploring-2563EB?style=flat-square)
+![GraphRAG](https://img.shields.io/badge/GraphRAG-Research-0F766E?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-Exploring-9333EA?style=flat-square)
+
+</div>
+
+## 🚀 Featured Projects & Research
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔗 Adaptive Graph Compression for GraphRAG
+
+Exploring reinforcement-learning-based graph compression to reduce retrieval costs while preserving useful graph structure.
+
+**Focus areas**
+
+- Knowledge graphs
+- GraphRAG
+- Reinforcement learning
+- Retrieval efficiency
+
+</td>
+<td width="50%" valign="top">
+
+### 🖼️ Hallucination Mitigation in Vision-Language Models
+
+Exploring approaches to identify, analyze, and mitigate hallucinations in vision-language models.
+
+**Focus areas**
+
+- Vision-language models
+- Hallucination detection
+- Model evaluation
+- AI reliability
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+
+
+## 🏆 Achievements
+
+- 🥇 Dean's Award recipient across multiple academic terms at AIUB
+- 📚 Continuously developing technical skills through coursework, independent learning, and research
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Muntasirul-Hoque&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+
+<img height="165" src="https://streak-stats.demolab.com?user=Muntasirul-Hoque&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+
+<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muntasirul-Hoque&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Let's Connect
+
+Interested in software development, AI research, and building useful things.
+
+**Learn. Build. Improve. Repeat.** 🚀
+
+</div>

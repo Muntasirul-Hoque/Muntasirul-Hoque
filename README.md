@@ -1,99 +1,28 @@
-<img src="assets/masthead.svg" width="100%" alt="Muntasirul Hoque, data analytics, Dhaka">
+<h1 align="center">Hi 👋, I'm Muntasirul Hoque</h1>
+<h3 align="center">CSE Undergraduate | Aspiring Data Analyst | Machine Learning Enthusiast</h3>
 
-<p align="center">
-  <a href="https://muntasirulhoque.vercel.app/">Portfolio</a> |
-  <a href="https://github.com/Muntasirul-Hoque/Portfolio/blob/main/public/assets/muntasirul-hoque-cv.pdf">Résumé</a> |
-  <a href="https://www.linkedin.com/in/muntasirul-hoque/">LinkedIn</a> |
-  <a href="mailto:muntasirulhoque7@gmail.com">Email</a>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=muntasirul-hoque&label=Profile%20views&color=0e75b6&style=flat" alt="muntasirul-hoque" /> </p>
+
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=muntasirul-hoque" alt="muntasirul-hoque" /></a> </p>
+
+- 🔭 I’m currently working on **House Price Prediction Using Machine Learning**
+
+- 👯 I’m looking to collaborate on Data Analytics, Machine Learning & Open-source projects **Adaptive-Graph-Compression-using-Reinforcement-Learning-for-Efficient-GraphRAG**
+
+- 👨‍💻 All of my projects are available at [https://muntasirulhoque.vercel.app/](https://muntasirulhoque.vercel.app/)
+
+- 📫 How to reach me **muntasirulhoque7@gmail.com**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/muntasirul-hoque" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muntasirul-hoque" height="30" width="40" /></a>
 </p>
 
-I'm a final-year Computer Science and Engineering student at American International University-Bangladesh, graduating in mid-2027. I like taking raw data and working out what it says, so a business can decide what to do next. Right now I'm building my skills in data analytics, data science and machine learning, and I'm looking for a **data analyst internship or entry-level role**.
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
 
-<table>
-<tr>
-<th width="33%">I analyse</th>
-<th width="33%">I research</th>
-<th width="33%">I build</th>
-</tr>
-<tr>
-<td valign="top">Customer churn and housing prices, with Python, SQL and statistics.</td>
-<td valign="top">Graph compression for GraphRAG using reinforcement learning.</td>
-<td valign="top">Applications in PHP, JavaScript and C#, backed by MySQL.</td>
-</tr>
-</table>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=muntasirul-hoque&show_icons=true&locale=en&layout=compact" alt="muntasirul-hoque" /></p>
 
-<img src="assets/stories.svg" width="100%" alt="Selected stories">
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=muntasirul-hoque&show_icons=true&locale=en" alt="muntasirul-hoque" /></p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>SaaS Customer Churn Analysis</h3>
-<p><em>In progress</em></p>
-<p>Which customers leave, and what are the early warning signs? Segmentation, retention and behaviour trends, ending in recommendations for business analysts and customer success teams.</p>
-<p><code>Python</code> <code>SQL</code> <code>Pandas</code> <code>Excel</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>House Price Prediction</h3>
-<p><em>Machine learning</em></p>
-<p>Exploring housing market data, engineering features and building models that predict property prices.</p>
-<p><code>Python</code> <code>Pandas</code> <code>NumPy</code> <code>Scikit-learn</code></p>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<h3><a href="https://github.com/Muntasirul-Hoque/WorkNest-Workforce-Management-System">WorkNest</a></h3>
-<p><em>Workforce management</em></p>
-<p>A role-based system for managing employee and organisation workflows.</p>
-<p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code></p>
-</td>
-<td valign="top">
-<h3><a href="https://github.com/Muntasirul-Hoque/Cafe-POS-Management-System">Cafe POS</a></h3>
-<p><em>Point of sale</em></p>
-<p>An application for handling a cafe's transactions and daily operations.</p>
-<p><code>C#</code> <code>.NET</code> <code>MySQL</code></p>
-</td>
-</tr>
-</table>
-
-<img src="assets/research.svg" width="100%" alt="The research desk">
-
-### [Adaptive graph compression for GraphRAG](https://github.com/Muntasirul-Hoque/Adaptive-Graph-Compression-using-Reinforcement-Learning-for-Efficient-GraphRAG)
-
-*Research co-author, 2026*
-
-Can a knowledge graph be made smaller and still support good answers? We use reinforcement learning (GRPO) to compress the graph used in Graph Retrieval-Augmented Generation.
-
-| F1 score | Context compression |
-|:---:|:---:|
-| **61.7%** | **66.9%** |
-
-<sub>Reported on a validation experiment.</sub>
-
-<img src="assets/toolbox.svg" width="100%" alt="The toolbox">
-
-| | |
-|---|---|
-| **Languages** | Python, SQL, PHP, JavaScript, C#, C++, C, Java |
-| **Data** | Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Microsoft Excel |
-| **Development** | MySQL, .NET, Git, GitHub |
-
-<img src="assets/archive.svg" width="100%" alt="From the archive">
-
-| Year | Entry |
-|---|---|
-| 2027 | BSc in Computer Science and Engineering, AIUB *(expected)* |
-| 2026 | Co-authored research on graph compression for GraphRAG |
-| 2025–26 | Dean's Honor Award, Fall (CGPA 3.75) |
-| 2024–25 | Dean's Honor Award, Spring (CGPA 3.91) and Fall (CGPA 3.95) |
-| 2023–24 | Finalist / Best Section, Science Poster Contest, AIUB |
-| 2022–23 | Secretary, Gaming & Affairs, AIUB Science Club |
-| 2022 | Bronze medal, WCA Cube Milao Bangladesh |
-| 2014 | Regional runner-up, Bangladesh Mathematical Olympiad |
-
-<img src="assets/numbers.svg" width="100%" alt="By the numbers">
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Muntasirul-Hoque&hide_border=true&background=F3EFE4&ring=22211F&fire=6E6A62&currStreakNum=22211F&sideNums=22211F&currStreakLabel=22211F&sideLabels=6E6A62&dates=6E6A62&stroke=D9CFB8" alt="GitHub contribution streak">
-</p>
-
-<p align="center"><em>Open to data roles, research collaborations and open-source projects.</em></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=muntasirul-hoque&" alt="muntasirul-hoque" /></p>

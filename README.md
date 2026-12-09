@@ -1,161 +1,99 @@
- <div align="center">
+<img src="assets/masthead.svg" width="100%" alt="Muntasirul Hoque, data analytics, Dhaka">
 
-# Hi, I'm Muntasirul Hoque 👋
+<p align="center">
+  <a href="https://muntasirulhoque.vercel.app/">Portfolio</a> |
+  <a href="https://github.com/Muntasirul-Hoque/Portfolio/blob/main/public/assets/muntasirul-hoque-cv.pdf">Résumé</a> |
+  <a href="https://www.linkedin.com/in/muntasirul-hoque/">LinkedIn</a> |
+  <a href="mailto:muntasirulhoque7@gmail.com">Email</a>
+</p>
 
-### CSE Student @ AIUB · Aspiring Software Developer · AI/ML Research Enthusiast
+I'm a final-year Computer Science and Engineering student at American International University-Bangladesh, graduating in mid-2027. I like taking raw data and working out what it says, so a business can decide what to do next. Right now I'm building my skills in data analytics, data science and machine learning, and I'm looking for a **data analyst internship or entry-level role**.
 
-*Building practical software, exploring intelligent systems, and learning by doing.*
+<table>
+<tr>
+<th width="33%">I analyse</th>
+<th width="33%">I research</th>
+<th width="33%">I build</th>
+</tr>
+<tr>
+<td valign="top">Customer churn and housing prices, with Python, SQL and statistics.</td>
+<td valign="top">Graph compression for GraphRAG using reinforcement learning.</td>
+<td valign="top">Applications in PHP, JavaScript and C#, backed by MySQL.</td>
+</tr>
+</table>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Muntasirul--Hoque-181717?style=flat-square&logo=github)](https://github.com/Muntasirul-Hoque)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/)
-[![Profile Views](https://komarev.com/ghpvc/?username=Muntasirul-Hoque&style=flat-square&color=blue)](https://github.com/Muntasirul-Hoque)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a Computer Science and Engineering student at **American International University-Bangladesh (AIUB)** interested in software engineering, artificial intelligence, and data-driven applications.
-
-I enjoy turning concepts into working applications while strengthening my programming and engineering fundamentals. Alongside web development, I'm exploring machine learning, NLP, knowledge graphs, and efficient retrieval systems.
-
-- 🎓 Pursuing CSE at AIUB
-- 💻 Learning through hands-on development and coursework projects
-- 🐍 Strengthening my Python and machine learning skills
-- 🤖 Exploring LLMs, NLP, and vision-language models
-- 🔗 Interested in GraphRAG, knowledge graphs, and retrieval efficiency
-- 🏆 Dean's Award recipient across multiple academic terms
-
-## 🧩 What I Do
+<img src="assets/stories.svg" width="100%" alt="Selected stories">
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### 💻 Software Development
-
-- Programming fundamentals
-- Web technologies and application development
-- Practical problem-solving
-
+<h3>SaaS Customer Churn Analysis</h3>
+<p><em>In progress</em></p>
+<p>Which customers leave, and what are the early warning signs? Segmentation, retention and behaviour trends, ending in recommendations for business analysts and customer success teams.</p>
+<p><code>Python</code> <code>SQL</code> <code>Pandas</code> <code>Excel</code></p>
 </td>
 <td width="50%" valign="top">
-
-### 🤖 AI & Intelligent Systems
-
-- Machine learning fundamentals
-- NLP and large language models
-- AI-powered applications
-
+<h3>House Price Prediction</h3>
+<p><em>Machine learning</em></p>
+<p>Exploring housing market data, engineering features and building models that predict property prices.</p>
+<p><code>Python</code> <code>Pandas</code> <code>NumPy</code> <code>Scikit-learn</code></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 📊 Data Science
-
-- Data analysis and experimentation
-- Data-driven problem-solving
-- Exploring intelligent data applications
-
+<td valign="top">
+<h3><a href="https://github.com/Muntasirul-Hoque/WorkNest-Workforce-Management-System">WorkNest</a></h3>
+<p><em>Workforce management</em></p>
+<p>A role-based system for managing employee and organisation workflows.</p>
+<p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code></p>
 </td>
-<td width="50%" valign="top">
-
-### 🔬 Research & Exploration
-
-- GraphRAG and knowledge graphs
-- Vision-language model hallucination
-- Retrieval efficiency and AI evaluation
-
+<td valign="top">
+<h3><a href="https://github.com/Muntasirul-Hoque/Cafe-POS-Management-System">Cafe POS</a></h3>
+<p><em>Point of sale</em></p>
+<p>An application for handling a cafe's transactions and daily operations.</p>
+<p><code>C#</code> <code>.NET</code> <code>MySQL</code></p>
 </td>
 </tr>
 </table>
 
-## 🛠️ Tech Stack
+<img src="assets/research.svg" width="100%" alt="The research desk">
 
-<div align="center">
+### [Adaptive graph compression for GraphRAG](https://github.com/Muntasirul-Hoque/Adaptive-Graph-Compression-using-Reinforcement-Learning-for-Efficient-GraphRAG)
 
-### Languages & Web Technologies
+*Research co-author, 2026*
 
-[![My Skills](https://skillicons.dev/icons?i=python,html,css,js&theme=dark)](https://skillicons.dev)
+Can a knowledge graph be made smaller and still support good answers? We use reinforcement learning (GRPO) to compress the graph used in Graph Retrieval-Augmented Generation.
 
-### Tools & Platforms
+| F1 score | Context compression |
+|:---:|:---:|
+| **61.7%** | **66.9%** |
 
-[![My Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)](https://skillicons.dev)
+<sub>Reported on a validation experiment.</sub>
 
-### Currently Exploring
+<img src="assets/toolbox.svg" width="100%" alt="The toolbox">
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-Exploring-8A2BE2?style=flat-square)
-![NLP](https://img.shields.io/badge/NLP-Exploring-2563EB?style=flat-square)
-![GraphRAG](https://img.shields.io/badge/GraphRAG-Research-0F766E?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLMs-Exploring-9333EA?style=flat-square)
+| | |
+|---|---|
+| **Languages** | Python, SQL, PHP, JavaScript, C#, C++, C, Java |
+| **Data** | Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Microsoft Excel |
+| **Development** | MySQL, .NET, Git, GitHub |
 
-</div>
+<img src="assets/archive.svg" width="100%" alt="From the archive">
 
-## 🚀 Featured Projects & Research
+| Year | Entry |
+|---|---|
+| 2027 | BSc in Computer Science and Engineering, AIUB *(expected)* |
+| 2026 | Co-authored research on graph compression for GraphRAG |
+| 2025–26 | Dean's Honor Award, Fall (CGPA 3.75) |
+| 2024–25 | Dean's Honor Award, Spring (CGPA 3.91) and Fall (CGPA 3.95) |
+| 2023–24 | Finalist / Best Section, Science Poster Contest, AIUB |
+| 2022–23 | Secretary, Gaming & Affairs, AIUB Science Club |
+| 2022 | Bronze medal, WCA Cube Milao Bangladesh |
+| 2014 | Regional runner-up, Bangladesh Mathematical Olympiad |
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="assets/numbers.svg" width="100%" alt="By the numbers">
 
-### 🔗 Adaptive Graph Compression for GraphRAG
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Muntasirul-Hoque&hide_border=true&background=F3EFE4&ring=22211F&fire=6E6A62&currStreakNum=22211F&sideNums=22211F&currStreakLabel=22211F&sideLabels=6E6A62&dates=6E6A62&stroke=D9CFB8" alt="GitHub contribution streak">
+</p>
 
-Exploring reinforcement-learning-based graph compression to reduce retrieval costs while preserving useful graph structure.
-
-**Focus areas**
-
-- Knowledge graphs
-- GraphRAG
-- Reinforcement learning
-- Retrieval efficiency
-
-</td>
-<td width="50%" valign="top">
-
-### 🖼️ Hallucination Mitigation in Vision-Language Models
-
-Exploring approaches to identify, analyze, and mitigate hallucinations in vision-language models.
-
-**Focus areas**
-
-- Vision-language models
-- Hallucination detection
-- Model evaluation
-- AI reliability
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-
-
-## 🏆 Achievements
-
-- 🥇 Dean's Award recipient across multiple academic terms at AIUB
-- 📚 Continuously developing technical skills through coursework, independent learning, and research
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Muntasirul-Hoque&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-
-<img height="165" src="https://streak-stats.demolab.com?user=Muntasirul-Hoque&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-
-<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muntasirul-Hoque&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
-
-</div>
-
----
-
-<div align="center">
-
-### 💬 Let's Connect
-
-Interested in software development, AI research, and building useful things.
-
-**Learn. Build. Improve. Repeat.** 🚀
-
-</div>
+<p align="center"><em>Open to data roles, research collaborations and open-source projects.</em></p>
